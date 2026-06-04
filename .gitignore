@@ -31,7 +31,7 @@ Thumbs.db
 
 # Data (large files — keep structure, ignore heavy exports)
 data/apple_health_export/
-data/*.csv
+#data/*.csv
 !data/.gitkeep
 
 # Model artifacts
@@ -39,7 +39,7 @@ data/*.csv
 *.pth
 *.pkl
 *.joblib
-models/
+#models/
 
 # Plans & reports (local working docs)
 plans/
