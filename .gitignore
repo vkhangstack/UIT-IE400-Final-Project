@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+*.key
+
+# Data (large files — keep structure, ignore heavy exports)
+data/apple_health_export/
+data/*.csv
+!data/.gitkeep
+
+# Model artifacts
+*.pt
+*.pth
+*.pkl
+*.joblib
+models/
+
+# Plans & reports (local working docs)
+plans/
+docs/
