@@ -1,4 +1,4 @@
-# Xây dựng mô hình phát hiện bất thường sức khỏe từ thiết bị đeo thông minh
+# Phát triển mô hình cảnh báo sớm bất thường sức khoẻ dựa trên dữ liệu từ thiết bị đeo thông minh
 
 > Đồ án cuối kỳ môn IE400 — Đại học Công nghệ Thông tin (UIT)
 
